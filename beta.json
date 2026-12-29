@@ -1,4 +1,4 @@
 {
-  "feed": "{\"channel\":\"beta\",\"version\":\"0.5.0-beta.1\",\"notes\":\"First test version with updates: Flont now looks for new versions itself, and you choose between official and beta versions in the settings.\",\"windows\":{\"size\":10439680,\"sha256\":\"79d0d8a1e474e2aa1748e8bc9e1816792acfa7d8176be1ba28b1bf7c4a3eb85b\"},\"android\":{\"size\":14996028,\"sha256\":\"b2946305433b7a0b66b56cd7acca4a93be7fdec00b135bd8ae90e6ad319a3567\"}}",
-  "signature": "e5b03baafb7ab80ab451748fe7bf4ba4b2a55924ef45a541e9940df5a7f38ad5c679855d3df3bcb0bcb3e17fbf22260f296fbd88952870cc5576557f94363306"
+  "feed": "{\"channel\":\"beta\",\"version\":\"0.5.0-beta.2\",\"notes\":\"Better ad and popup blocking, separate Shield choices for burner tabs, and fixes for clearing data and the app lock.\",\"windows\":{\"size\":11409408,\"sha256\":\"e6d369627022f8345975047eabbc08cc592c81a20f57684218281fcf6c7dece7\"},\"android\":{\"size\":17601412,\"sha256\":\"d6c5131eb016692ed4624bc5bf55857f03094c27bff56fc3810dfdeae5c6b466\"}}",
+  "signature": "7aa0e25fa2d472d45c24bf67d51fd487822d8e104bfd5ca7cadbbde4d410a1083a2b23c01d70dac4bfa7a8ccf7b9b24fde2d9e4ef24d89126b82465004f1b60e"
 }
