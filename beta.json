@@ -1,4 +1,4 @@
 {
-  "feed": "{\"channel\":\"beta\",\"version\":\"0.5.0-beta.2\",\"notes\":\"Better ad and popup blocking, separate Shield choices for burner tabs, and fixes for clearing data and the app lock.\",\"windows\":{\"size\":11409408,\"sha256\":\"e6d369627022f8345975047eabbc08cc592c81a20f57684218281fcf6c7dece7\"},\"android\":{\"size\":17601412,\"sha256\":\"d6c5131eb016692ed4624bc5bf55857f03094c27bff56fc3810dfdeae5c6b466\"}}",
-  "signature": "7aa0e25fa2d472d45c24bf67d51fd487822d8e104bfd5ca7cadbbde4d410a1083a2b23c01d70dac4bfa7a8ccf7b9b24fde2d9e4ef24d89126b82465004f1b60e"
+  "feed": "{\"channel\":\"beta\",\"version\":\"0.5.0-beta.3\",\"notes\":\"Safer logins: Flont on Windows no longer loads library files that were planted next to it, boxes inside pages can no longer offer to open programs, and crash reports stay on your computer. Flont warns when the browser engine needs an update, and on Android 12 and newer other apps can no longer draw over it.\",\"windows\":{\"size\":11441664,\"sha256\":\"98fbbf1219a500368c7d75b1be40cf0b9ebde671cc3514c8f7843c2a307cf3cc\"},\"android\":{\"size\":17601456,\"sha256\":\"c60cb3d6e889e64cccf4da2a9c8487203225078c6f34bb35060f9433156fa287\"}}",
+  "signature": "5b082d5652308dfffe8ab2e5af3179f7e5c484bfbe4fc987ec206f52d343e543f1ccc9bc2f18d4ca629002264213a50d9231d72055fc89516152775ad66c450e"
 }
