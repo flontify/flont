@@ -1,4 +1,4 @@
 {
-  "feed": "{\"channel\":\"beta\",\"version\":\"0.5.0-beta.3\",\"notes\":\"Safer logins: Flont on Windows no longer loads library files that were planted next to it, boxes inside pages can no longer offer to open programs, and crash reports stay on your computer. Flont warns when the browser engine needs an update, and on Android 12 and newer other apps can no longer draw over it.\",\"windows\":{\"size\":11441664,\"sha256\":\"98fbbf1219a500368c7d75b1be40cf0b9ebde671cc3514c8f7843c2a307cf3cc\"},\"android\":{\"size\":17601456,\"sha256\":\"c60cb3d6e889e64cccf4da2a9c8487203225078c6f34bb35060f9433156fa287\"}}",
-  "signature": "5b082d5652308dfffe8ab2e5af3179f7e5c484bfbe4fc987ec206f52d343e543f1ccc9bc2f18d4ca629002264213a50d9231d72055fc89516152775ad66c450e"
+  "feed": "{\"channel\":\"beta\",\"version\":\"0.5.0-beta.4\",\"notes\":\"Android: the screen now turns for videos in full screen. Wide videos turn it sideways, tall ones keep it upright, and it goes back to normal afterwards.\",\"windows\":{\"size\":11441664,\"sha256\":\"07e10354c90d9db55fa49db56fa409744ad2b1a154c4a8f851c7b54bad3f8168\"},\"android\":{\"size\":17617836,\"sha256\":\"2f78e1acce2ce0465b9dc365390b0303d0a1b1a8588d9ef1daeb666be20acfe4\"}}",
+  "signature": "b962bdbd271cefd11a76342b5962905c9d5b77ae32c79182b7990daae4cd9cec86e19076cc409525903a6fc43024079fd78e03088b7abbac9543b9f7bda6c702"
 }
