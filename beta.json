@@ -1,4 +1,4 @@
 {
-  "feed": "{\"channel\":\"beta\",\"version\":\"0.5.0-beta.4\",\"notes\":\"Android: the screen now turns for videos in full screen. Wide videos turn it sideways, tall ones keep it upright, and it goes back to normal afterwards.\",\"windows\":{\"size\":11441664,\"sha256\":\"07e10354c90d9db55fa49db56fa409744ad2b1a154c4a8f851c7b54bad3f8168\"},\"android\":{\"size\":17617836,\"sha256\":\"2f78e1acce2ce0465b9dc365390b0303d0a1b1a8588d9ef1daeb666be20acfe4\"}}",
-  "signature": "b962bdbd271cefd11a76342b5962905c9d5b77ae32c79182b7990daae4cd9cec86e19076cc409525903a6fc43024079fd78e03088b7abbac9543b9f7bda6c702"
+  "feed": "{\"channel\":\"beta\",\"version\":\"0.5.0-beta.5\",\"notes\":\"A refresh button that is easy to find. Android: new, in the bar next to the tabs button. Windows: now at the right end of the address bar.\",\"windows\":{\"size\":11445248,\"sha256\":\"61978a6ee08f422227ac590fc28ddb5d3c2bfc6add421559ba2f8e245270b0f1\"},\"android\":{\"size\":17618368,\"sha256\":\"a370cf39b9219f222aa986e9ced5b1064be8863d9a2d90763c768e25f5a8da81\"}}",
+  "signature": "185ba50ee7b32f44370c00550b34fd2a2e2fe313f006c970f230f82f22e0cb502d787e1325eb15852bcb055cb42254b4b42f9658b2555b2a3a47b29d8d7e0709"
 }
